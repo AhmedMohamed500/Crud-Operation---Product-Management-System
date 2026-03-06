@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud Project</title>
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!--Google Fonts-->
+
+    <!--Bootstrap-framework-->
+    <link rel="stylesheet" href="Css/bootstrap.min.css">
+    <!--Bootstrap-framework-->
+
+    <!--PWA-->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#0d6efd">
+    <!--PWA-->
+
+
+    <!--Font-Awesome-->
+    <link rel="stylesheet" href="Css/all.min.css">
+    <!--Font-Awesome-->
+
+    <!--Css-File-->
+    <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="Css/main.css">
+    <!--Css-File-->
+
+</head>
+
+<body>
+    <div on click = "getSearchMood(this.id)"class="Crud">
+
+        <div class="Head">
+            <h2>Crud</h2>
+            <p class="Project-Description">Product Management System</p>
+        </div>
+        <div class="inputs">
+            <input class="rounded-2" onkeyup="getTotal()" placeholder="title" type="text" id="title">
+            <div class="price">
+                <input class="rounded-2" class="rounded-2" onkeyup="getTotal()" placeholder="price" type="text" id="price">
+                <input class="rounded-2"  onkeyup="getTotal()" placeholder="taxes" type="text" id="taxes">
+                <input class="rounded-2" onkeyup="getTotal()" placeholder="ads" type="text" id="ads">
+                <input class="rounded-2" onkeyup="getTotal()" placeholder="discount" type="text" id="discount">
+                <small id="Total">5556</small>
+            </div>
+            <input class="rounded-2" placeholder="count" type="number" id="count">
+            <input class="rounded-2" placeholder="category" type="text" id="category">
+            <button class="btn rounded-2 create-button p-0 fw-bold" id="submit">Create</button>
+
+            
+
+        </div>
+
+
+        <div class="outputs">
+            <div class="Search-part">
+                <input class="rounded-2" onkeyup="searchData(this.value)" type="text" id="search" placeholder="Search">
+                <div class="info-Buttons">
+                <button onclick = "getSearchMood(this.id)" class="btn btn-primary text-center" id="search-title" >Search By Title</button>
+                <button onclick = "getSearchMood(this.id)" class="btn btn-primary text-center" id="search-catergory" >Search By Category</button>
+                <button onclick="downloadPDF(this.value)" class="btn btn-primary text-center" id="Download">Download Pdf</button>
+                <button onclick="downloadExcel()" class="btn btn-primary text-center" id="Download">Excel Sheet</button>
+            </div>
+            </div>
+            <div id="DeleteAll" >
+                
+            </div>
+
+            <div class="table-container">
+    <table id="myTable">
+        <thead>
+            <tr>
+                <th>id</th>
+                <th>title</th>
+                <th>price</th>
+                <th>taxes</th>
+                <th>ads</th>
+                <th>discount</th>
+                <th>total</th>
+                <th>category</th>
+                <th>update</th>
+                <th>delete</th>
+            </tr>
+        </thead>
+        <tbody id="tbody">
+            </tbody>
+    </table>
+</div>
+        </div>
+
+    
+
+    </div>
+
+
+
+
+
+<!--Sweet Alert 2-->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<!--Sweet Alert 2-->
+
+<!--Pdf Download-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.28/jspdf.plugin.autotable.min.js"></script>
+<!--Pdf Download-->
+    
+<!--Excel Sheet-->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+<!--Excel Sheet-->
+
+
+<script src="js/Script.js"></script>
+<script src="js/bootstrap.bundle.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
